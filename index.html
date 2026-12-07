@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎒 Campus Lost & Found</h1>
+    <p>Report lost belongings or help return found items around campus.</p>
+</header>
+
+<main class="container">
+
+    <section class="form-card">
+        <h2>Report an Item</h2>
+
+        <form id="itemForm">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Report Type</label>
+                    <select id="type" required>
+                        <option value="Lost">Lost Item</option>
+                        <option value="Found">Found Item</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Category</label>
+                    <select id="category" required>
+                        <option value="Electronics">Electronics</option>
+                        <option value="ID / Cards">ID / Cards</option>
+                        <option value="Books / Notes">Books / Notes</option>
+                        <option value="Bags / Clothing">Bags / Clothing</option>
+                        <option value="Keys / Other">Keys / Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Item Name</label>
+                <input type="text" id="title"
+                    placeholder="e.g. Blue Water Bottle" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Campus Location</label>
+                    <input type="text" id="location"
+                        placeholder="e.g. Library" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Date</label>
+                    <input type="date" id="date" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Description</label>
+                <textarea id="description"
+                    placeholder="Enter item details..." required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Your Contact</label>
+                <input type="text" id="contact"
+                    placeholder="Email or Phone" required>
+            </div>
+
+            <button type="submit" class="btn-primary">
+                Submit Report
+            </button>
+
+        </form>
+    </section>
+
+    <section class="listings-section">
+
+        <h2>Recent Reports</h2>
+
+        <div class="controls">
+            <input type="text" id="searchInput"
+                placeholder="Search items...">
+
+            <select id="filterType">
+                <option value="All">All Types</option>
+                <option value="Lost">Lost Only</option>
+                <option value="Found">Found Only</option>
+            </select>
+
+            <select id="filterCategory">
+                <option value="All">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="ID / Cards">ID / Cards</option>
+                <option value="Books / Notes">Books / Notes</option>
+                <option value="Bags / Clothing">Bags / Clothing</option>
+                <option value="Keys / Other">Keys / Other</option>
+            </select>
+        </div>
+
+        <div id="itemsGrid" class="items-grid"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Campus Lost & Found | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
